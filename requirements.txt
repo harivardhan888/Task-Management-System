@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+alembic
+# For PostgreSQL
+psycopg2-binary
+asyncpg
+# For SQLite (optional, but good for local dev if chosen)
+aiosqlite
